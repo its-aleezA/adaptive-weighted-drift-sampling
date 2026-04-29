@@ -159,12 +159,12 @@ In a live deployment, an analyst sampling network logs with standard random samp
 
 | Role | Member |
 |---|---|
-| Method Design & Mathematical Foundation | Lead |
-| Core Implementation | Shaheer |
-| Statistical Validation | Ibrahim |
-| Real-World Application & Research | Majid |
-| Documentation & Report | Awais |
-| Graphics & Visualisation | Asjad |
+| Method Design & Mathematical Foundation | [Aleeza](https://github.com/its-aleezA) - Lead |
+| Core Implementation | [Shaheer](https://github.com/ShaheerAfzal) |
+| Statistical Validation | [Ibrahim](https://github.com/Ibrahim5570) |
+| Real-World Application & Research | [Majid](https://github.com/ayeshamajid3) |
+| Documentation & Report | [Awais](https://github.com/awais-usman) |
+| Graphics & Visualisation | [Asjad](https://github.com/MrAsjad) |
 
 ---
 
